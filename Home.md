@@ -18,15 +18,15 @@ The app's name TAPPIRU is taken from a Japanese slang word 'tapiru', which means
 
 ## Wiki Links:
 
-* [Database Schema](https://github.com/E-F-III/Brainscape-Clone/wiki/Database-Schema)
-* [User Stories](https://github.com/E-F-III/Brainscape-Clone/wiki/User-Stories)
-* [API Routes](https://github.com/E-F-III/Brainscape-Clone/wiki/API-Routes)
-* [Redux State Shape](https://github.com/E-F-III/Brainscape-Clone/wiki/Redux-State-Shape)
-* [App Features](https://github.com/E-F-III/Brainscape-Clone/wiki/Features-List)
-* [Wireframes](https://github.com/E-F-III/Brainscape-Clone/wiki/Wireframes)
+* [Database Schema](https://github.com/E-F-III/tapiru/wiki/Database-Schema)
+* [User Stories](https://github.com/E-F-III/tapiru/wiki/User-Stories)
+* [API Routes](https://github.com/E-F-III/tapiru/wiki/API-Routes)
+* [Redux State Shape](https://github.com/E-F-III/tapiru/wiki/Redux-State-Shape)
+* [App Features](https://github.com/E-F-III/tapiru/wiki/Features-List)
+* [Wireframes](https://github.com/E-F-III/tapiru/wiki/Wireframes)
 ***
 
-## How to run Leitner-scape Locally:
+## How to run TAPPIRU Locally:
 ## Run Locally
 - Clone the repository
 - cd into the project directory and run ``pipenv install`` 
@@ -45,6 +45,8 @@ REACT_APP_BASE_URL=http://localhost:5000
 ```
 flask db upgrade
 flask seed all
+flask run
+
 ```
 - The second terminal will be used for the frontend server. cd into the react-app directory and run the following commands
 ```
