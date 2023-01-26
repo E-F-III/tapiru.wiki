@@ -1,0 +1,1 @@
+redux state shape goes here
