@@ -7,7 +7,7 @@
 
 ## Business account features 
 * Create
- * test
+  * test
 
 ### Businesses (MVP #1)
 
