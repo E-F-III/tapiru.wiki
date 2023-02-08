@@ -74,3 +74,9 @@
   * A logged in user is able to edit their check-ins within a time-frame, incase a mistake was made on input
 * Delete
   * A logged in user is able to delete their check-ins within a time-frame, incase a mistake was made
+
+### Search
+* A logged in user is able to search for a business by name
+
+### Maps
+* A logged in user is able to view a map of businesses in the area
