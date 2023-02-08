@@ -57,7 +57,7 @@
 
 ## Personal Account features
 
-### Wishlist
+### Wishlist 
 * Create
   * A logged in user is able to add items offered by a business to their wishlist
 * Read
@@ -65,7 +65,7 @@
 * Delete
   * A logged in user is able to remove/delete items from their wishlist
 
-### Check-Ins
+### Check-Ins ( MVP #4 )
 * Create
   * A logged in user is able to create a record of what item they ordered, alongside additional information such as ice levels, sugar levels, and toppings
 * Read
