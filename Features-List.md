@@ -37,24 +37,6 @@
 * Delete
   * A business account is able to delete items from their menus
 
-### Item prices
-* Create
-  * A business account is able to associate prices to specific sizes of an item
-* Read
-  * Any logged in user is able to view prices of an item
-* Update
-  * A business account is able to update pricing information for their items
-* Delete
-  * A business account is able to delete pricing information for their items
-
-### Business Payments
-* Create
-  * A business account is able to specify what payment types their business accepts
-* Read
-  * Any logged in user is able to see the payment types accepted by a business
-* Delete
-  * A business account is able to remove existing payment types accepted by their business
-
 ## Personal Account features
 
 ### Wishlist 
