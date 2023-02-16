@@ -1,5 +1,5 @@
 # TAPPIRU
-TAPPIRU is a project inspired by the webapp "Untappd". Untappd is a way to socially share the brew you're enjoying, as well as where you're enjoying it, with your friends.
+TAPPIRU is a project inspired by the webapp "Untappd". Untappd is a way to socially share the brew you're enjoying, as well as where you're enjoying it, with your friends. TAPPIRU's theme revolves around BobaTea instead of Beers
 
 The app's name TAPPIRU is taken from a Japanese slang word 'tapiru', which means 'to drink tapioca drinks'. Tapioca drinks, aka BOBATEA!!
 
