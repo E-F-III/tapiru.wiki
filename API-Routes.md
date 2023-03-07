@@ -841,7 +841,7 @@ Create a drink for a menu
     }
     ```
 
-Create a topping for a menu
+### Create a topping for a menu
 
 - Require Authentication: true
 - Require proper authorization: Menu must be owned a business created by the current user
